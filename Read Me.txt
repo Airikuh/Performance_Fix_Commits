@@ -1,0 +1,19 @@
+Erika Valle-Baird
+Assignment 1
+CIS 580, Data Analytics in Software Engineering
+Fall 2025
+October 2, 2025
+Read Me File
+
+The Following Steps are Required to Run the Project:
+Open Your Command Prompt
+Use the 'cd' Command to Move to the Location Where Your Project will be.
+Ensure Pydriller is Downloaded: 'git clone https://github.com/ishepard/pydriller'
+Create a Virtual Environment: 'python -m venv myenv'
+Activate the Virtual Environment (I am Using the Command Prompt, so Activation is Different. If you are Using Something Else, Your Activation May be Different): '.\myenv\Scripts\activate'
+Install the Dependencies Using: 'pip install -r requirements.txt'
+Run the Following Line: 'python try.py' to run the File. 
+
+
+(I included the VR_Project_List file so you do not have to grab it from the Google Drive)
+
